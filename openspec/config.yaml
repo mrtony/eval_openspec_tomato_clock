@@ -1,20 +1,28 @@
 schema: spec-driven
 
-# Project context (optional)
-# This is shown to AI when creating artifacts.
-# Add your tech stack, conventions, style guides, domain knowledge, etc.
-# Example:
-#   context: |
-#     Tech stack: TypeScript, React, Node.js
-#     We use conventional commits
-#     Domain: e-commerce platform
+context: |
+  專案：番茄鐘計時器（Pomodoro Timer）
+  類型：純前端網頁應用，單一 index.html 檔案
+  技術棧：HTML、CSS、JavaScript（零框架、零依賴、零建置流程）
+  瀏覽器 API：Web Audio API（提示音）、Notification API（桌面通知）、localStorage（持久化）
+  介面：SVG 圓形進度環、CSS 變數主題系統（工作紅/休息綠）、全螢幕置中佈局
+  Git 慣例：Conventional Commits（feat/fix/chore/docs 等）
+  語言：介面與文件使用繁體中文
 
-# Per-artifact rules (optional)
-# Add custom rules for specific artifacts.
-# Example:
-#   rules:
-#     proposal:
-#       - Keep proposals under 500 words
-#       - Always include a "Non-goals" section
-#     tasks:
-#       - Break tasks into chunks of max 2 hours
+rules:
+  proposal:
+    - 以繁體中文撰寫
+    - 保持簡潔，不超過 500 字
+    - Capabilities 名稱使用 kebab-case 英文
+  design:
+    - 以繁體中文撰寫
+    - 所有變更必須維持單檔架構（index.html）
+    - 不引入外部依賴或建置工具
+  specs:
+    - 規格標題使用英文，描述可混用中英文
+    - 每個 Requirement 至少包含一個 Scenario
+    - Scenario 使用 WHEN/THEN 格式
+  tasks:
+    - 以繁體中文撰寫任務描述
+    - 每個任務應可在單次工作階段內完成
+    - 按依賴順序排列（先做的排前面）
